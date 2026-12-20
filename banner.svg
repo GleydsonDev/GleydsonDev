@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Gleydson, infraestrutura de TI e desenvolvimento. Patch panel com cabos etiquetados TypeScript, Python, PostgreSQL, Next.js, Active Directory e n8n.">
+<style>text{font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;fill:#1B2430}.n{font-size:9px}.n text{fill:#8A93A0}.f{font-size:13px;font-weight:600;text-anchor:middle}.l{fill:#4CE07A;animation:b 1.6s steps(2,jump-none) infinite}@keyframes b{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.l{animation:none}}</style>
+<defs><pattern id="p" x="672" y="124" width="38" height="52" patternUnits="userSpaceOnUse"><rect width="28" height="22" rx="2" fill="#0F1114"/><rect x="8" y="16" width="12" height="6" fill="#23272E"/><circle cx="25" cy="-2" r="2" fill="#3A404A"/></pattern></defs>
+<rect width="1200" height="400" rx="18" fill="#DCE1E6"/>
+<text x="64" y="168" font-size="76" font-weight="700" letter-spacing="-2">Gleydson</text>
+<text x="66" y="214" font-size="26">Infraestrutura de TI e desenvolvimento</text>
+<text x="66" y="250" font-size="19" style="fill:#56616E">Sistemas para a área da saúde, de Natal (RN)</text>
+<rect x="648" y="92" width="496" height="136" rx="6" fill="#23272E"/><rect x="640" y="92" width="10" height="136" rx="3" fill="#3A404A"/><rect x="1142" y="92" width="10" height="136" rx="3" fill="#3A404A"/>
+<g fill="#15181D"><circle cx="645" cy="110" r="3"/><circle cx="645" cy="210" r="3"/><circle cx="1147" cy="110" r="3"/><circle cx="1147" cy="210" r="3"/></g>
+<rect x="672" y="120" width="456" height="80" fill="url(#p)"/>
+<g class="n"><text x="683.5 721.5 759.5 797.5 835.5 873.5 911.5 949.5 987.5 1023 1028 1061 1066 1099 1104" y="118">123456789101112</text><text x="681 686 719 724 757 762 795 800 833 838 871 876 909 914 947 952 985 990 1023 1028 1061 1066 1099 1104" y="212">131415161718192021222324</text></g>
+<circle class="l" cx="697" cy="122" r="2" style="animation-delay:0.00s"/>
+<circle class="l" cx="773" cy="202" r="2" style="animation-delay:0.27s"/>
+<circle class="l" cx="887" cy="122" r="2" style="animation-delay:0.54s"/>
+<circle class="l" cx="963" cy="202" r="2" style="animation-delay:0.81s"/>
+<circle class="l" cx="1039" cy="122" r="2" style="animation-delay:1.08s"/>
+<circle class="l" cx="1115" cy="202" r="2" style="animation-delay:1.35s"/>
+<path d="M686 154C686 234 690 212 690 278V400" fill="none" stroke="#1E63C8" stroke-width="9" stroke-linecap="round"/><rect x="674" y="126" width="24" height="32" rx="4" fill="#1E63C8"/><rect x="641" y="278" width="98" height="26" rx="4" fill="#fff" stroke="#1E63C8" stroke-width="2"/><text class="f" x="690" y="296">TypeScript</text>
+<path d="M762 206C762 286 770 260 770 326V400" fill="none" stroke="#E8B21E" stroke-width="9" stroke-linecap="round"/><rect x="750" y="178" width="24" height="32" rx="4" fill="#E8B21E"/><rect x="736" y="326" width="68" height="26" rx="4" fill="#fff" stroke="#E8B21E" stroke-width="2"/><text class="f" x="770" y="344">Python</text>
+<path d="M876 154C876 234 850 212 850 278V400" fill="none" stroke="#2E9E5B" stroke-width="9" stroke-linecap="round"/><rect x="864" y="126" width="24" height="32" rx="4" fill="#2E9E5B"/><rect x="801" y="278" width="98" height="26" rx="4" fill="#fff" stroke="#2E9E5B" stroke-width="2"/><text class="f" x="850" y="296">PostgreSQL</text>
+<path d="M952 206C952 286 930 260 930 326V400" fill="none" stroke="#C8402E" stroke-width="9" stroke-linecap="round"/><rect x="940" y="178" width="24" height="32" rx="4" fill="#C8402E"/><rect x="892.5" y="326" width="75" height="26" rx="4" fill="#fff" stroke="#C8402E" stroke-width="2"/><text class="f" x="930" y="344">Next.js</text>
+<path d="M1028 154C1028 234 1010 212 1010 278V400" fill="none" stroke="#6B4FC8" stroke-width="9" stroke-linecap="round"/><rect x="1016" y="126" width="24" height="32" rx="4" fill="#6B4FC8"/><rect x="938" y="278" width="144" height="26" rx="4" fill="#fff" stroke="#6B4FC8" stroke-width="2"/><text class="f" x="1010" y="296">Active Directory</text>
+<path d="M1104 206C1104 286 1090 260 1090 326V400" fill="none" stroke="#E07B1E" stroke-width="9" stroke-linecap="round"/><rect x="1092" y="178" width="24" height="32" rx="4" fill="#E07B1E"/><rect x="1067.5" y="326" width="45" height="26" rx="4" fill="#fff" stroke="#E07B1E" stroke-width="2"/><text class="f" x="1090" y="344">n8n</text>
+</svg>
